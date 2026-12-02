@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-02T00:14Z",
+  "snapshot_utc": "2026-12-02T00:18Z",
   "gauges": [
     {
       "lid": "ACMC1",
@@ -146,24 +146,6 @@
       "valid_time": "2026-12-01T22:54:00Z"
     },
     {
-      "lid": "HOKN7",
-      "name": "Contentnea Creek at Hookerton",
-      "state": "NC",
-      "category": "minor",
-      "stage": 14.03,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
-    },
-    {
-      "lid": "URVO1",
-      "name": "Stillwater Creek at Uhrichsville",
-      "state": "OH",
-      "category": "minor",
-      "stage": 10.11,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
-    },
-    {
       "lid": "SRPW1",
       "name": "Skokomish River near Potlatch",
       "state": "WA",
@@ -254,51 +236,6 @@
       "valid_time": "2026-12-01T22:45:00Z"
     },
     {
-      "lid": "GTNN7",
-      "name": "Contentnea Creek at Grifton",
-      "state": "NC",
-      "category": "action",
-      "stage": 15.15,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:30:00Z"
-    },
-    {
-      "lid": "BGWN7",
-      "name": "N.E. Cape Fear River near Burgaw",
-      "state": "NC",
-      "category": "action",
-      "stage": 8.29,
-      "unit": "ft",
-      "valid_time": "2026-12-01T22:30:00Z"
-    },
-    {
-      "lid": "KINN7",
-      "name": "Neuse River at Kinston",
-      "state": "NC",
-      "category": "action",
-      "stage": 13.38,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:15:00Z"
-    },
-    {
-      "lid": "NSSN7",
-      "name": "Neuse River at Main St in Seven Springs",
-      "state": "NC",
-      "category": "action",
-      "stage": 13.4,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:40:00Z"
-    },
-    {
-      "lid": "PGVN7",
-      "name": "Tar River at Greenville",
-      "state": "NC",
-      "category": "action",
-      "stage": 12.49,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
-    },
-    {
       "lid": "NSBT2",
       "name": "Neches River at Saltwater Barrier",
       "state": "TX",
@@ -306,24 +243,6 @@
       "stage": 3.43,
       "unit": "ft",
       "valid_time": "2026-12-01T23:15:00Z"
-    },
-    {
-      "lid": "FKNV2",
-      "name": "Blackwater River (VA) above Franklin",
-      "state": "VA",
-      "category": "action",
-      "stage": 6.87,
-      "unit": "ft",
-      "valid_time": "2026-12-01T22:45:00Z"
-    },
-    {
-      "lid": "CKHV2",
-      "name": "Chickahominy River near Providence Forge",
-      "state": "VA",
-      "category": "action",
-      "stage": 8.4,
-      "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
     },
     {
       "lid": "SRCW1",

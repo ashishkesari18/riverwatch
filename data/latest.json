@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-02T00:14Z",
+  "snapshot_utc": "2026-12-02T00:18Z",
   "watchlist": [
     {
       "lid": "BRKM2",
@@ -88,7 +88,7 @@
       "unit": "ft",
       "valid_time": "2026-12-01T23:00:00Z",
       "flood_stage": 52.0,
-      "change_24h": -0.6600000000000001,
+      "change_24h": -0.6699999999999982,
       "forecast_peak": 30.9,
       "forecast_peak_time": "2026-12-01T18:00:00Z"
     },
@@ -101,7 +101,7 @@
       "unit": "ft",
       "valid_time": "2026-12-01T23:30:00Z",
       "flood_stage": 30.0,
-      "change_24h": 0.28000000000000025,
+      "change_24h": 0.2699999999999996,
       "forecast_peak": 4.7,
       "forecast_peak_time": "2026-12-02T06:00:00Z"
     },
@@ -175,9 +175,9 @@
       "name": "Columbia River at Vancouver",
       "state": "WA",
       "category": "no_flooding",
-      "stage": 4.75,
+      "stage": 4.72,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:30:00Z",
+      "valid_time": "2026-12-01T23:36:00Z",
       "flood_stage": 16.0,
       "change_24h": 0.6499999999999995,
       "forecast_peak": 6.05,

@@ -16,11 +16,11 @@ and redraws the dashboard below. No servers, no API keys, no cost.
 <!-- riverwatch:start -->
 ## 🌊 Live status
 
-_Last updated **Dec 2, 2026 at 00:18 UTC** · snapshot #2 · updates every 12 hours_
+_Last updated **Dec 2, 2026 at 00:20 UTC** · snapshot #3 · updates every 12 hours_
 
 ### Across the US right now
 
-**8** gauges in major flood · **0** moderate · **9** minor · **11** at action stage _(of 4,701 gauges reporting, partial scan)_
+**8** gauges in major flood · **0** moderate · **11** minor · **21** at action stage _(of 7,102 gauges reporting, partial scan)_
 
 <img src="charts/national_trend.svg" alt="US gauges at or above flood stage over time">
 
@@ -42,7 +42,7 @@ _Last updated **Dec 2, 2026 at 00:18 UTC** · snapshot #2 · updates every 12 ho
 | 🟠 Minor flood | [Georgetown (in NAVD88)](https://water.noaa.gov/gauges/GTWF1), FL | 2.5 ft | Dec 1, 22:54 UTC |
 | 🟠 Minor flood | [Shell Bluff Park (in NAVD88)](https://water.noaa.gov/gauges/SAKF1), FL | 2.14 ft | Dec 1, 22:54 UTC |
 
-_…and 13 more in [`data/flooding_now.json`](data/flooding_now.json)._
+_…and 25 more in [`data/flooding_now.json`](data/flooding_now.json)._
 
 ### Watchlist
 

@@ -46,6 +46,47 @@ class TestParsing(unittest.TestCase):
         self.assertEqual(store.hourly_rows(None), {})
 
 
+class TestClient(unittest.TestCase):
+    """The API client must ride out rate limits but give up on real errors."""
+
+    @staticmethod
+    def http_error(code, retry_after=None):
+        import email.message
+        import urllib.error
+        headers = email.message.Message()
+        if retry_after is not None:
+            headers["Retry-After"] = str(retry_after)
+        return urllib.error.HTTPError("https://x", code, "err", headers, None)
+
+    @staticmethod
+    def ok_response(payload):
+        import io
+        response = mock.MagicMock()
+        response.__enter__.return_value = io.BytesIO(json.dumps(payload).encode())
+        return response
+
+    def test_rate_limit_is_retried_using_retry_after(self):
+        responses = [self.http_error(429, retry_after=7), self.ok_response({"gauges": []})]
+        with mock.patch("urllib.request.urlopen", side_effect=responses), \
+             mock.patch("time.sleep") as sleep:
+            self.assertEqual(nwps.get_json("/gauges"), {"gauges": []})
+        sleep.assert_called_once_with(7)
+
+    def test_404_is_not_retried(self):
+        with mock.patch("urllib.request.urlopen", side_effect=[self.http_error(404)]), \
+             mock.patch("time.sleep") as sleep:
+            with self.assertRaises(nwps.NotFound):
+                nwps.get_json("/gauges/NOPE1")
+        sleep.assert_not_called()
+
+    def test_gives_up_after_retries(self):
+        import urllib.error
+        with mock.patch("urllib.request.urlopen", side_effect=[self.http_error(503)] * 3), \
+             mock.patch("time.sleep"):
+            with self.assertRaises(urllib.error.HTTPError):
+                nwps.get_json("/gauges", retries=3)
+
+
 class TestStorage(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
@@ -154,6 +195,7 @@ class TestEndToEnd(unittest.TestCase):
             mock.patch.object(nwps, "gauge", side_effect=self.fake_gauge),
             mock.patch.object(nwps, "stageflow", return_value=STAGEFLOW),
             mock.patch.object(nwps, "gauges_in_box", side_effect=[BBOX, BBOX[:5], BBOX, BBOX[:5]]),
+            mock.patch.object(nwps, "pause"),
         ]
         for p in self.patches:
             p.start()

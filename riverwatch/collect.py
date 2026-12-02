@@ -24,6 +24,7 @@ def log(msg: str) -> None:
 def collect_watchlist() -> list[dict]:
     summaries = []
     for lid in WATCHLIST:
+        nwps.pause()
         try:
             meta = nwps.gauge(lid)
         except Exception as err:  # keep going: one bad gauge shouldn't sink the run
@@ -50,6 +51,7 @@ def collect_national() -> tuple[dict, list[dict]]:
     seen: dict[str, dict] = {}
     ok = 0
     for i, box in enumerate(TILES, 1):
+        nwps.pause()
         try:
             for g in nwps.gauges_in_box(*box):
                 if g.get("lid"):

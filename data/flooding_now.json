@@ -1,0 +1,338 @@
+{
+  "snapshot_utc": "2026-12-02T00:14Z",
+  "gauges": [
+    {
+      "lid": "ACMC1",
+      "name": "Arroyo Corte Madera del Presidio  ",
+      "state": "CA",
+      "category": "major",
+      "stage": 22.84,
+      "unit": "ft",
+      "valid_time": "2026-12-01T21:05:00Z"
+    },
+    {
+      "lid": "GENF1",
+      "name": "St. Johns River above Lake Harney",
+      "state": "FL",
+      "category": "major",
+      "stage": 12.84,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "ASTF1",
+      "name": "St. Johns River at Astor",
+      "state": "FL",
+      "category": "major",
+      "stage": 4.24,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:30:00Z"
+    },
+    {
+      "lid": "COCF1",
+      "name": "St. Johns River near Cocoa",
+      "state": "FL",
+      "category": "major",
+      "stage": 17.89,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:15:00Z"
+    },
+    {
+      "lid": "DLAF1",
+      "name": "St. Johns River near Deland",
+      "state": "FL",
+      "category": "major",
+      "stage": 6.49,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "SNFF1",
+      "name": "St. Johns River near Sanford",
+      "state": "FL",
+      "category": "major",
+      "stage": 9.23,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "DCBN8",
+      "name": "Devils Lake near Devils Lake",
+      "state": "ND",
+      "category": "major",
+      "stage": 49.79,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "ESLN8",
+      "name": "Eastern Stump Lake near Lakota",
+      "state": "ND",
+      "category": "major",
+      "stage": 49.75,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:15:00Z"
+    },
+    {
+      "lid": "CJRC1",
+      "name": "Conejo Creek at Ridge View",
+      "state": "CA",
+      "category": "minor",
+      "stage": 113.71,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:45:00Z"
+    },
+    {
+      "lid": "TSYC1",
+      "name": "Santa Clara River at Torrey Road",
+      "state": "CA",
+      "category": "minor",
+      "stage": 618.12,
+      "unit": "ft",
+      "valid_time": "2026-12-01T19:24:00Z"
+    },
+    {
+      "lid": "MNRC2",
+      "name": "Mancos River near Mancos",
+      "state": "CO",
+      "category": "minor",
+      "stage": 6.16,
+      "unit": "ft",
+      "valid_time": "2026-12-01T00:00:00Z"
+    },
+    {
+      "lid": "CELF1",
+      "name": "Crescent Lake at Crescent City (in NAVD88)",
+      "state": "FL",
+      "category": "minor",
+      "stage": 2.14,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:54:00Z"
+    },
+    {
+      "lid": "DCSF1",
+      "name": "Dunns Creek State Park Boat Ramp (in MHHW)",
+      "state": "FL",
+      "category": "minor",
+      "stage": 1.62,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:54:00Z"
+    },
+    {
+      "lid": "GTWF1",
+      "name": "Georgetown (in NAVD88)",
+      "state": "FL",
+      "category": "minor",
+      "stage": 2.5,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:54:00Z"
+    },
+    {
+      "lid": "SAKF1",
+      "name": "Shell Bluff Park (in NAVD88)",
+      "state": "FL",
+      "category": "minor",
+      "stage": 2.14,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:54:00Z"
+    },
+    {
+      "lid": "SJWF1",
+      "name": "St Johns River at Welaka (in MHHW)",
+      "state": "FL",
+      "category": "minor",
+      "stage": 1.59,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:54:00Z"
+    },
+    {
+      "lid": "HOKN7",
+      "name": "Contentnea Creek at Hookerton",
+      "state": "NC",
+      "category": "minor",
+      "stage": 14.03,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "URVO1",
+      "name": "Stillwater Creek at Uhrichsville",
+      "state": "OH",
+      "category": "minor",
+      "stage": 10.11,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "SRPW1",
+      "name": "Skokomish River near Potlatch",
+      "state": "WA",
+      "category": "minor",
+      "stage": 17.23,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "MOEA3",
+      "name": "Moenkopi Wash near Tuba city",
+      "state": "AZ",
+      "category": "action",
+      "stage": 26.36,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:45:00Z"
+    },
+    {
+      "lid": "CRMC1",
+      "name": "Carmel River Lagoon  ",
+      "state": "CA",
+      "category": "action",
+      "stage": 10.97,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:25:00Z"
+    },
+    {
+      "lid": "MCBC1",
+      "name": "Marsh Creek Reservoir  ",
+      "state": "CA",
+      "category": "action",
+      "stage": 168.41,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:15:00Z"
+    },
+    {
+      "lid": "NRBF1",
+      "name": "New River near Lake Butler (in NAVD88)",
+      "state": "FL",
+      "category": "action",
+      "stage": 89.27,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:45:00Z"
+    },
+    {
+      "lid": "RODF1",
+      "name": "Ocklawaha River below Kirkpatrick Dam (in NAVD88)",
+      "state": "FL",
+      "category": "action",
+      "stage": 4.16,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "SJLF1",
+      "name": "St. Johns River at Jacksonville (in MHHW)",
+      "state": "FL",
+      "category": "action",
+      "stage": 1.16,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "SERI3",
+      "name": "East Fork White River near Seymour",
+      "state": "IN",
+      "category": "action",
+      "stage": 9.51,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:45:00Z"
+    },
+    {
+      "lid": "RALI3",
+      "name": "Flatrock River near Raleigh",
+      "state": "IN",
+      "category": "action",
+      "stage": 5.04,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:45:00Z"
+    },
+    {
+      "lid": "LYNI3",
+      "name": "Wabash River at Linn Grove",
+      "state": "IN",
+      "category": "action",
+      "stage": 9.95,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:45:00Z"
+    },
+    {
+      "lid": "GTNN7",
+      "name": "Contentnea Creek at Grifton",
+      "state": "NC",
+      "category": "action",
+      "stage": 15.15,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:30:00Z"
+    },
+    {
+      "lid": "BGWN7",
+      "name": "N.E. Cape Fear River near Burgaw",
+      "state": "NC",
+      "category": "action",
+      "stage": 8.29,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:30:00Z"
+    },
+    {
+      "lid": "KINN7",
+      "name": "Neuse River at Kinston",
+      "state": "NC",
+      "category": "action",
+      "stage": 13.38,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:15:00Z"
+    },
+    {
+      "lid": "NSSN7",
+      "name": "Neuse River at Main St in Seven Springs",
+      "state": "NC",
+      "category": "action",
+      "stage": 13.4,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:40:00Z"
+    },
+    {
+      "lid": "PGVN7",
+      "name": "Tar River at Greenville",
+      "state": "NC",
+      "category": "action",
+      "stage": 12.49,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "NSBT2",
+      "name": "Neches River at Saltwater Barrier",
+      "state": "TX",
+      "category": "action",
+      "stage": 3.43,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:15:00Z"
+    },
+    {
+      "lid": "FKNV2",
+      "name": "Blackwater River (VA) above Franklin",
+      "state": "VA",
+      "category": "action",
+      "stage": 6.87,
+      "unit": "ft",
+      "valid_time": "2026-12-01T22:45:00Z"
+    },
+    {
+      "lid": "CKHV2",
+      "name": "Chickahominy River near Providence Forge",
+      "state": "VA",
+      "category": "action",
+      "stage": 8.4,
+      "unit": "ft",
+      "valid_time": "2026-12-01T23:00:00Z"
+    },
+    {
+      "lid": "SRCW1",
+      "name": "Skokomish River at Combined Forks Virtual Gage",
+      "state": "WA",
+      "category": "action",
+      "stage": 3.19,
+      "unit": "kcfs",
+      "valid_time": "2026-12-01T21:30:00Z"
+    }
+  ]
+}

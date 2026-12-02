@@ -59,6 +59,11 @@ def pause() -> None:
     time.sleep(PAUSE_SECONDS)
 
 
+def cooldown(seconds: int = 60) -> None:
+    """Longer rest before a second pass over requests that were rate-limited."""
+    time.sleep(seconds)
+
+
 def gauge(lid: str) -> dict:
     return get_json(f"/gauges/{lid}")
 

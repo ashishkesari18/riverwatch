@@ -50,15 +50,27 @@ def collect_watchlist() -> list[dict]:
 def collect_national() -> tuple[dict, list[dict]]:
     seen: dict[str, dict] = {}
     ok = 0
-    for i, box in enumerate(TILES, 1):
-        nwps.pause()
-        try:
-            for g in nwps.gauges_in_box(*box):
-                if g.get("lid"):
-                    seen[g["lid"]] = g
-            ok += 1
-        except Exception as err:
-            log(f"  ! tile {i}/{len(TILES)} {box} failed: {err}")
+
+    def scan(boxes: list[tuple]) -> list[tuple]:
+        nonlocal ok
+        failed = []
+        for box in boxes:
+            nwps.pause()
+            try:
+                for g in nwps.gauges_in_box(*box):
+                    if g.get("lid"):
+                        seen[g["lid"]] = g
+                ok += 1
+            except Exception as err:
+                log(f"  ! tile {TILES.index(box) + 1}/{len(TILES)} {box} failed: {err}")
+                failed.append(box)
+        return failed
+
+    failed = scan(list(TILES))
+    if failed:  # usually rate limiting: rest, then give those tiles one more chance
+        log(f"  retrying {len(failed)} tile(s) after a cool-down")
+        nwps.cooldown()
+        scan(failed)
     summary, flooding = render.summarize_national(list(seen.values()))
     summary.update(tiles_ok=ok, tiles_total=len(TILES))
     log(f"  national: {len(seen)} gauges, {ok}/{len(TILES)} tiles, "

@@ -196,6 +196,7 @@ class TestEndToEnd(unittest.TestCase):
             mock.patch.object(nwps, "stageflow", return_value=STAGEFLOW),
             mock.patch.object(nwps, "gauges_in_box", side_effect=[BBOX, BBOX[:5], BBOX, BBOX[:5]]),
             mock.patch.object(nwps, "pause"),
+            mock.patch.object(nwps, "cooldown"),
         ]
         for p in self.patches:
             p.start()
@@ -223,6 +224,14 @@ class TestEndToEnd(unittest.TestCase):
         self.assertEqual(collect.main(), 0)  # same minute, same data: nothing duplicated
         self.assertEqual((self.tmp / "data/readings/BRKM2.csv").read_text(), rows_before)
         self.assertEqual(len(store.read_rows(self.tmp / "data/national_history.csv")), 1)
+
+    def test_failed_tile_gets_a_second_chance(self):
+        import urllib.error
+        limited = urllib.error.HTTPError("https://x", 429, "Too Many Requests", None, None)
+        with mock.patch.object(nwps, "gauges_in_box", side_effect=[limited, BBOX[:5], BBOX]):
+            national, _ = collect.collect_national()
+        self.assertEqual((national["tiles_ok"], national["tiles_total"]), (2, 2))
+        nwps.cooldown.assert_called_once()
 
     def test_total_outage_changes_nothing(self):
         with mock.patch.object(nwps, "gauge", side_effect=OSError("down")), \

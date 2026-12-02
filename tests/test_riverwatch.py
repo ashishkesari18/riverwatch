@@ -130,6 +130,7 @@ class TestSummaries(unittest.TestCase):
     def test_forecast_peak(self):
         sf = copy.deepcopy(STAGEFLOW)
         sf["forecast"] = {"data": [
+            {"validTime": "2026-12-01T18:00:00Z", "primary": 9.9},  # before the latest reading: ignored
             {"validTime": "2026-12-02T00:00:00Z", "primary": 5.1},
             {"validTime": "2026-12-02T12:00:00Z", "primary": 6.4},
             {"validTime": "2026-12-03T00:00:00Z", "primary": -999},

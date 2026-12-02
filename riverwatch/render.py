@@ -77,10 +77,16 @@ def summarize_gauge(meta: dict, stageflow: dict | None, rows: list[dict]) -> dic
         cutoff = last_time - timedelta(days=SPARKLINE_DAYS)
         series = [(t, s) for t, s in series if parse_time(t) >= cutoff]
 
+    # Forecast series start at issue time, which can be hours before the latest
+    # observation; only points after "now" (the latest reading) are a forecast.
     forecast_peak = forecast_peak_time = None
     forecast = ((stageflow or {}).get("forecast") or {}).get("data") or []
+    after = observed.get("validTime") if stage is not None else None
+    if not after and series:
+        after = series[-1][0]
     points = [(value(p.get("primary")), p.get("validTime")) for p in forecast]
-    points = [p for p in points if p[0] is not None and p[1]]
+    points = [p for p in points if p[0] is not None and p[1]
+              and (not after or parse_time(p[1]) > parse_time(after))]
     if points:
         forecast_peak, forecast_peak_time = max(points, key=lambda p: p[0])
 

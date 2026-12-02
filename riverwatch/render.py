@@ -173,7 +173,9 @@ def trend_svg(history: list[dict], width: int = 720, height: int = 150) -> str:
     """Line chart of how many gauges were at or above minor flood, per snapshot."""
     left, right, top, bottom = 44, 12, 26, 26
     font = 'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif"'
-    pts = [(r["snapshot_utc"], int(r["in_flood"])) for r in history if r.get("in_flood") not in (None, "")]
+    # Partial scans (some tiles failed) undercount, so they're left off the trend.
+    complete = [r for r in history if r.get("tiles_ok", "") == r.get("tiles_total", "")]
+    pts = [(r["snapshot_utc"], int(r["in_flood"])) for r in complete if r.get("in_flood") not in (None, "")]
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">',
         f'<text x="{left}" y="15" font-size="12" fill="#8c959f" {font}>'

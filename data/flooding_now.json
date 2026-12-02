@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-02T00:20Z",
+  "snapshot_utc": "2026-12-02T00:29Z",
   "gauges": [
     {
       "lid": "ACMC1",
@@ -24,9 +24,9 @@
       "name": "St. Johns River at Astor",
       "state": "FL",
       "category": "major",
-      "stage": 4.24,
+      "stage": 4.25,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:30:00Z"
+      "valid_time": "2026-12-01T23:30:00Z"
     },
     {
       "lid": "COCF1",
@@ -78,9 +78,9 @@
       "name": "Conejo Creek at Ridge View",
       "state": "CA",
       "category": "minor",
-      "stage": 113.71,
+      "stage": 113.55,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:45:00Z"
+      "valid_time": "2026-12-02T00:00:00Z"
     },
     {
       "lid": "TSYC1",
@@ -107,16 +107,16 @@
       "category": "minor",
       "stage": 2.14,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:54:00Z"
+      "valid_time": "2026-12-01T23:42:00Z"
     },
     {
       "lid": "DCSF1",
       "name": "Dunns Creek State Park Boat Ramp (in MHHW)",
       "state": "FL",
       "category": "minor",
-      "stage": 1.62,
+      "stage": 1.61,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:54:00Z"
+      "valid_time": "2026-12-01T23:48:00Z"
     },
     {
       "lid": "GTWF1",
@@ -125,16 +125,16 @@
       "category": "minor",
       "stage": 2.5,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:54:00Z"
+      "valid_time": "2026-12-01T23:42:00Z"
     },
     {
       "lid": "SAKF1",
       "name": "Shell Bluff Park (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 2.14,
+      "stage": 2.13,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:54:00Z"
+      "valid_time": "2026-12-01T23:48:00Z"
     },
     {
       "lid": "SJWF1",
@@ -182,22 +182,31 @@
       "valid_time": "2026-12-01T23:45:00Z"
     },
     {
+      "lid": "CLLC1",
+      "name": "Calleguas Creek at CSUCI Bridge",
+      "state": "CA",
+      "category": "action",
+      "stage": 7.14,
+      "unit": "ft",
+      "valid_time": "2026-12-02T00:00:00Z"
+    },
+    {
       "lid": "CRMC1",
       "name": "Carmel River Lagoon  ",
       "state": "CA",
       "category": "action",
       "stage": 10.97,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:25:00Z"
+      "valid_time": "2026-12-01T23:55:00Z"
     },
     {
       "lid": "MCBC1",
       "name": "Marsh Creek Reservoir  ",
       "state": "CA",
       "category": "action",
-      "stage": 168.41,
+      "stage": 168.4,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:15:00Z"
+      "valid_time": "2026-12-01T23:45:00Z"
     },
     {
       "lid": "NRBF1",
@@ -240,18 +249,18 @@
       "name": "Flatrock River near Raleigh",
       "state": "IN",
       "category": "action",
-      "stage": 5.04,
+      "stage": 5.02,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:45:00Z"
+      "valid_time": "2026-12-01T23:45:00Z"
     },
     {
       "lid": "LYNI3",
       "name": "Wabash River at Linn Grove",
       "state": "IN",
       "category": "action",
-      "stage": 9.95,
+      "stage": 9.96,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:45:00Z"
+      "valid_time": "2026-12-01T23:45:00Z"
     },
     {
       "lid": "GTNN7",
@@ -267,9 +276,9 @@
       "name": "N.E. Cape Fear River near Burgaw",
       "state": "NC",
       "category": "action",
-      "stage": 8.29,
+      "stage": 8.31,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:30:00Z"
+      "valid_time": "2026-12-01T23:30:00Z"
     },
     {
       "lid": "KINN7",
@@ -321,9 +330,9 @@
       "name": "Pawcatuck at Westerly",
       "state": "RI",
       "category": "action",
-      "stage": 6.57,
+      "stage": 6.56,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
+      "valid_time": "2026-12-02T00:00:00Z"
     },
     {
       "lid": "NSBT2",
@@ -339,18 +348,18 @@
       "name": "Blackwater River (VA) above Franklin",
       "state": "VA",
       "category": "action",
-      "stage": 6.87,
+      "stage": 6.85,
       "unit": "ft",
-      "valid_time": "2026-12-01T22:45:00Z"
+      "valid_time": "2026-12-01T23:45:00Z"
     },
     {
       "lid": "CKHV2",
       "name": "Chickahominy River near Providence Forge",
       "state": "VA",
       "category": "action",
-      "stage": 8.4,
+      "stage": 8.38,
       "unit": "ft",
-      "valid_time": "2026-12-01T23:00:00Z"
+      "valid_time": "2026-12-02T00:00:00Z"
     },
     {
       "lid": "SRCW1",

@@ -1,5 +1,5 @@
 {
-  "snapshot_utc": "2026-12-17T21:22Z",
+  "snapshot_utc": "2026-12-18T11:28Z",
   "gauges": [
     {
       "lid": "KIPA2",
@@ -8,25 +8,16 @@
       "category": "major",
       "stage": 5.56,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "KWGA2",
       "name": "Kwigillingok Tide Gauge at Kwigillingok (MHHW datum)",
       "state": "AK",
       "category": "major",
-      "stage": 6.55,
+      "stage": 6.54,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "CNJC1",
-      "name": "Conejo Creek above Highway 101",
-      "state": "CA",
-      "category": "major",
-      "stage": 21.42,
-      "unit": "ft",
-      "valid_time": "2026-12-17T19:40:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "PCUF1",
@@ -42,45 +33,45 @@
       "name": "St. Johns River above Lake Harney",
       "state": "FL",
       "category": "major",
-      "stage": 11.47,
+      "stage": 11.44,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "ASTF1",
       "name": "St. Johns River at Astor",
       "state": "FL",
       "category": "major",
-      "stage": 4.31,
+      "stage": 4.26,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "DLAF1",
       "name": "St. Johns River near Deland",
       "state": "FL",
       "category": "major",
-      "stage": 6.33,
+      "stage": 6.3,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "SNFF1",
       "name": "St. Johns River near Sanford",
       "state": "FL",
       "category": "major",
-      "stage": 8.63,
+      "stage": 8.56,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "DCBN8",
       "name": "Devils Lake near Devils Lake",
       "state": "ND",
       "category": "major",
-      "stage": 49.75,
+      "stage": 49.73,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "ESLN8",
@@ -89,547 +80,583 @@
       "category": "major",
       "stage": 49.75,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
+    },
+    {
+      "lid": "CNJC1",
+      "name": "Conejo Creek above Highway 101",
+      "state": "CA",
+      "category": "moderate",
+      "stage": 21.32,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:25:00Z"
     },
     {
       "lid": "NOCF1",
       "name": "Joshua Creek at Nocatee",
       "state": "FL",
       "category": "moderate",
-      "stage": 14.52,
+      "stage": 14.24,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "RODF1",
       "name": "Ocklawaha River below Kirkpatrick Dam (in NAVD88)",
       "state": "FL",
       "category": "moderate",
-      "stage": 6.24,
+      "stage": 6.21,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "COCF1",
       "name": "St. Johns River near Cocoa",
       "state": "FL",
       "category": "moderate",
-      "stage": 16.85,
+      "stage": 16.8,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "NRDA2",
       "name": "Nuyakuk River near Dillingham",
       "state": "AK",
       "category": "minor",
-      "stage": 70.6,
+      "stage": 62.84,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "PTTA4",
       "name": "Cache River at Patterson",
       "state": "AR",
       "category": "minor",
-      "stage": 9.54,
+      "stage": 9.51,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "FLYF1",
       "name": "Fenholloway River at Foley",
       "state": "FL",
       "category": "minor",
-      "stage": 38.33,
+      "stage": 38.29,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "GTWF1",
       "name": "Georgetown (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 2.55,
+      "stage": 2.49,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:54:00Z"
+      "valid_time": "2026-12-18T10:48:00Z"
     },
     {
       "lid": "ARHF1",
       "name": "Horse Creek near Arcadia at SR 72",
       "state": "FL",
       "category": "minor",
-      "stage": 13.25,
+      "stage": 12.98,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "WIMF1",
       "name": "Little Manatee River near Wimauma at US 301",
       "state": "FL",
       "category": "minor",
-      "stage": 11.76,
+      "stage": 11.3,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "RERF1",
       "name": "Little Withlacoochee River at Rerdell (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 65.38,
+      "stage": 65.34,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
-    },
-    {
-      "lid": "MKHF1",
-      "name": "Manatee River near Myakka Head at SR 64",
-      "state": "FL",
-      "category": "minor",
-      "stage": 11.13,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "NRBF1",
       "name": "New River near Lake Butler (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 92.46,
+      "stage": 92.02,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "EURF1",
       "name": "Ocklawaha River at Eureka",
       "state": "FL",
       "category": "minor",
-      "stage": 22.06,
+      "stage": 22.02,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "ARCF1",
       "name": "Peace River at SR 70 Arcadia",
       "state": "FL",
       "category": "minor",
-      "stage": 11.65,
+      "stage": 11.94,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "OLPF1",
       "name": "Santa Fe River at O'leno State Park (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 46.25,
+      "stage": 46.71,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "RRZF1",
       "name": "Santa Fe River at River Rise near High Springs (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 38.62,
+      "stage": 39.24,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "WORF1",
       "name": "Santa Fe River at Worthington Springs (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 61.5,
+      "stage": 61.22,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "SJWF1",
       "name": "St Johns River at Welaka (in MHHW)",
       "state": "FL",
       "category": "minor",
-      "stage": 1.67,
+      "stage": 1.58,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:54:00Z"
+      "valid_time": "2026-12-18T09:54:00Z"
     },
     {
       "lid": "NBRF1",
       "name": "St Marks River above Natural Bridge Road (in NAVD88)",
       "state": "FL",
       "category": "minor",
-      "stage": 11.7,
+      "stage": 11.61,
       "unit": "ft",
-      "valid_time": "2026-12-17T18:45:00Z"
+      "valid_time": "2026-12-18T08:45:00Z"
     },
     {
       "lid": "MACF1",
       "name": "St. Marys River near Macclenny",
       "state": "FL",
       "category": "minor",
-      "stage": 14.93,
+      "stage": 14.66,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "STEF1",
       "name": "Steinhatchee River near Cross City",
       "state": "FL",
       "category": "minor",
-      "stage": 22.17,
+      "stage": 22.05,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "ABAG1",
       "name": "Alabaha River at GA Highway 203 near Blackshear",
       "state": "GA",
       "category": "minor",
-      "stage": 9.58,
+      "stage": 9.41,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "OFFG1",
       "name": "Little Satilla River near Offerman",
       "state": "GA",
       "category": "minor",
-      "stage": 10.43,
+      "stage": 10.23,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "TMOG1",
       "name": "Satilla River at GA-158 above Millwood",
       "state": "GA",
       "category": "minor",
-      "stage": 15.15,
+      "stage": 15.19,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "SMTG1",
       "name": "St. Marys River at Traders Hill",
       "state": "GA",
       "category": "minor",
-      "stage": 7.14,
+      "stage": 7.43,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "URVO1",
       "name": "Stillwater Creek at Uhrichsville",
       "state": "OH",
       "category": "minor",
-      "stage": 10.75,
+      "stage": 10.74,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
       "lid": "CCKS1",
       "name": "Cedar Creek at Congaree NP near Gadsden",
       "state": "SC",
       "category": "minor",
-      "stage": 9.7,
+      "stage": 9.81,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "CEAS1",
-      "name": "Congaree River at Carolina Eastman",
-      "state": "SC",
-      "category": "minor",
-      "stage": 118.0,
-      "unit": "ft",
-      "valid_time": "2026-12-17T17:35:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "GADS1",
       "name": "Congaree River at Congaree National Park",
       "state": "SC",
       "category": "minor",
-      "stage": 16.89,
+      "stage": 15.51,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
+    },
+    {
+      "lid": "JAMS1",
+      "name": "Santee River near Jamestown",
+      "state": "SC",
+      "category": "minor",
+      "stage": 10.95,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:30:00Z"
+    },
+    {
+      "lid": "SRPW1",
+      "name": "Skokomish River near Potlatch",
+      "state": "WA",
+      "category": "minor",
+      "stage": 17.09,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:30:00Z"
+    },
+    {
+      "lid": "SFTA2",
+      "name": "Bering Sea Tide Gauge at Shishmaref (MHHW datum)",
+      "state": "AK",
+      "category": "action",
+      "stage": 4.72,
+      "unit": "ft",
+      "valid_time": "2026-12-17T23:12:00Z"
     },
     {
       "lid": "GULA2",
       "name": "Gulkana River at the Richardson Highway near Gulkana",
       "state": "AK",
       "category": "action",
-      "stage": 9.54,
+      "stage": 9.45,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:51:00Z"
+      "valid_time": "2026-12-18T10:51:00Z"
     },
     {
       "lid": "PRKA3",
       "name": "Gila River at Painted Rock Lake",
       "state": "AZ",
       "category": "action",
-      "stage": 559.23,
+      "stage": 558.7,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "MOEA3",
       "name": "Moenkopi Wash near Tuba city",
       "state": "AZ",
       "category": "action",
-      "stage": 26.46,
+      "stage": 26.69,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "MCBC1",
       "name": "Marsh Creek Reservoir  ",
       "state": "CA",
       "category": "action",
-      "stage": 168.41,
+      "stage": 168.42,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "LITF1",
       "name": "Alafia River at Lithia Pinecrest Road at Lithia",
       "state": "FL",
       "category": "action",
-      "stage": 12.05,
+      "stage": 11.46,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "ELFF1",
       "name": "Anclote River near Elfers at Little Road",
       "state": "FL",
       "category": "action",
-      "stage": 19.24,
+      "stage": 18.36,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "BIGF1",
       "name": "Big Slough Canal Near Myakka City",
       "state": "FL",
       "category": "action",
-      "stage": 30.08,
+      "stage": 30.13,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "CELF1",
       "name": "Crescent Lake at Crescent City (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 1.62,
+      "stage": 1.58,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:42:00Z"
+      "valid_time": "2026-12-18T10:42:00Z"
     },
     {
       "lid": "WRGF1",
       "name": "Cypress Creek at SR 54 Worthington Gardens",
       "state": "FL",
       "category": "action",
-      "stage": 7.66,
+      "stage": 7.92,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "DCSF1",
       "name": "Dunns Creek State Park Boat Ramp (in MHHW)",
       "state": "FL",
       "category": "action",
-      "stage": 1.18,
+      "stage": 1.07,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:54:00Z"
+      "valid_time": "2026-12-18T10:48:00Z"
     },
     {
       "lid": "PLMF1",
       "name": "Fisheating Creek at Palmdale",
       "state": "FL",
       "category": "action",
-      "stage": 5.2,
+      "stage": 5.33,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "LSSF1",
       "name": "Lake Sampson near Starke (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 131.28,
+      "stage": 131.27,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
+    },
+    {
+      "lid": "MKHF1",
+      "name": "Manatee River near Myakka Head at SR 64",
+      "state": "FL",
+      "category": "action",
+      "stage": 9.87,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "ASKF1",
       "name": "Munson Slough at Ames Sink (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 12.84,
+      "stage": 12.25,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:20:00Z"
+      "valid_time": "2026-12-18T10:20:00Z"
     },
     {
       "lid": "MSSF1",
       "name": "Ocklawaha River at Moss Bluff Dam",
       "state": "FL",
       "category": "action",
-      "stage": 43.08,
+      "stage": 42.65,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "CNRF1",
       "name": "Ocklawaha River near Conner",
       "state": "FL",
       "category": "action",
-      "stage": 37.55,
+      "stage": 37.32,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "OKRF1",
       "name": "Ocklawaha River near Ocala",
       "state": "FL",
       "category": "action",
-      "stage": 38.53,
+      "stage": 38.31,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "ZFSF1",
       "name": "Peace River at Zolfo Springs",
       "state": "FL",
       "category": "action",
-      "stage": 14.67,
+      "stage": 14.41,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
+    },
+    {
+      "lid": "POEF1",
+      "name": "Santa Fe River at Poe Springs Pool (in NAVD88)",
+      "state": "FL",
+      "category": "action",
+      "stage": 27.09,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "FWHF1",
       "name": "Santa Fe River near Fort White (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 22.09,
+      "stage": 22.45,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "GRMF1",
       "name": "Santa Fe River near Graham (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 111.4,
+      "stage": 111.14,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "SAKF1",
       "name": "Shell Bluff Park (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 1.61,
+      "stage": 1.57,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:54:00Z"
+      "valid_time": "2026-12-18T09:54:00Z"
     },
     {
       "lid": "LRSF1",
       "name": "St Marks River at Leckinger (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 6.9,
+      "stage": 6.84,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:54:00Z"
+      "valid_time": "2026-12-18T10:54:00Z"
     },
     {
       "lid": "NEPF1",
       "name": "St. Marks River near Newport on Old Magnolia Rd (in stage datum)",
       "state": "FL",
       "category": "action",
-      "stage": 7.41,
+      "stage": 7.38,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "TCLF1",
       "name": "Thomas Creek (FL) at SR 115 near Callahan (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 6.45,
+      "stage": 6.32,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "THMF1",
       "name": "Thomas Creek (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 2.77,
+      "stage": 2.78,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:48:00Z"
+      "valid_time": "2026-12-18T10:48:00Z"
     },
     {
       "lid": "PINF1",
       "name": "Withlacoochee River near Pinetta - CR 150 (in NAVD88)",
       "state": "FL",
       "category": "action",
-      "stage": 59.62,
+      "stage": 59.81,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
-    },
-    {
-      "lid": "CLDG1",
-      "name": "Ochlockonee River near Coolidge",
-      "state": "GA",
-      "category": "action",
-      "stage": 8.36,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "TMLG1",
       "name": "Ochlockonee River near Thomasville (US 84)",
       "state": "GA",
       "category": "action",
-      "stage": 10.08,
+      "stage": 9.86,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "ATKG1",
       "name": "Satilla River at Atkinson",
       "state": "GA",
       "category": "action",
-      "stage": 12.04,
+      "stage": 12.35,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "AYSG1",
       "name": "Satilla River near Waycross",
       "state": "GA",
       "category": "action",
-      "stage": 14.61,
+      "stage": 15.18,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "MNIG1",
       "name": "St. Marys River at Moniac",
       "state": "GA",
       "category": "action",
-      "stage": 11.03,
+      "stage": 10.95,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
+    },
+    {
+      "lid": "FGOG1",
+      "name": "Suwannee River at Fargo",
+      "state": "GA",
+      "category": "action",
+      "stage": 102.04,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "VDSG1",
       "name": "Withlacoochee River above Valdosta (Skipper Bridge Rd)",
       "state": "GA",
       "category": "action",
-      "stage": 133.97,
+      "stage": 133.96,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "VDRG1",
@@ -638,43 +665,61 @@
       "category": "action",
       "stage": 124.91,
       "unit": "ft",
-      "valid_time": "2026-12-17T15:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
+    },
+    {
+      "lid": "BNNI4",
+      "name": "North Bear Creek at 51st St Dr at Brandon (IFC)",
+      "state": "IA",
+      "category": "action",
+      "stage": 805.41,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:00:00Z"
+    },
+    {
+      "lid": "ACKI1",
+      "name": "Antelope Creek (ID) near Darlington",
+      "state": "ID",
+      "category": "action",
+      "stage": 5.7,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "BEDI3",
       "name": "East Fork White River at Rivervale",
       "state": "IN",
       "category": "action",
-      "stage": 15.59,
+      "stage": 16.23,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "SERI3",
       "name": "East Fork White River near Seymour",
       "state": "IN",
       "category": "action",
-      "stage": 10.42,
+      "stage": 9.38,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:45:00Z"
+      "valid_time": "2026-12-18T09:45:00Z"
     },
     {
       "lid": "EVVI3",
       "name": "Ohio River at Evansville",
       "state": "IN",
       "category": "action",
-      "stage": 26.55,
+      "stage": 26.26,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
-      "lid": "BLFI3",
-      "name": "Wabash River at Bluffton",
+      "lid": "CVGI3",
+      "name": "Wabash River at Covington",
       "state": "IN",
       "category": "action",
-      "stage": 7.29,
+      "stage": 11.88,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "LAFI3",
@@ -683,61 +728,70 @@
       "category": "action",
       "stage": 8.28,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "LYNI3",
       "name": "Wabash River at Linn Grove",
       "state": "IN",
       "category": "action",
-      "stage": 9.85,
+      "stage": 9.14,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:45:00Z"
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "PETI3",
       "name": "White River (IN) above Petersburg",
       "state": "IN",
       "category": "action",
-      "stage": 13.32,
+      "stage": 13.48,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
+    },
+    {
+      "lid": "HZNI3",
+      "name": "White River (IN) at Old U.S. Highway 41 located at Hazleton",
+      "state": "IN",
+      "category": "action",
+      "stage": 12.43,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:45:00Z"
     },
     {
       "lid": "PTRI3",
       "name": "White River (IN) at Petersburg",
       "state": "IN",
       "category": "action",
-      "stage": 12.51,
+      "stage": 12.7,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "OWBK2",
       "name": "Ohio River at Owensboro",
       "state": "KY",
       "category": "action",
-      "stage": 24.06,
+      "stage": 24.04,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "PINN4",
       "name": "Passaic River at Pine Brook",
       "state": "NJ",
       "category": "action",
-      "stage": 18.68,
+      "stage": 18.64,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
       "lid": "BOON4",
       "name": "Rockaway River at Boonton",
       "state": "NJ",
       "category": "action",
-      "stage": 306.12,
+      "stage": 306.01,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "CMTN5",
@@ -746,151 +800,106 @@
       "category": "action",
       "stage": 5.54,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "KILO1",
       "name": "Killbuck Creek at Killbuck",
       "state": "OH",
       "category": "action",
-      "stage": 14.13,
+      "stage": 13.77,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "ZANO1",
-      "name": "Muskingum River at Zanesville",
-      "state": "OH",
-      "category": "action",
-      "stage": 16.81,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
       "lid": "CSHO1",
       "name": "Muskingum River below Coshocton",
       "state": "OH",
       "category": "action",
-      "stage": 14.42,
+      "stage": 13.4,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "BVLO1",
-      "name": "Paint Creek near Bourneville",
-      "state": "OH",
-      "category": "action",
-      "stage": 9.07,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
-    },
-    {
-      "lid": "TFFO1",
-      "name": "Sandusky River at Tiffin",
-      "state": "OH",
-      "category": "action",
-      "stage": 6.57,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:45:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
       "lid": "PKTO1",
       "name": "Scioto River at Piketon",
       "state": "OH",
       "category": "action",
-      "stage": 18.67,
+      "stage": 17.01,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "PRGO1",
-      "name": "Scioto River at Prospect",
-      "state": "OH",
-      "category": "action",
-      "stage": 9.23,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "DVLO1",
       "name": "Tuscarawas River at Dover Dam Tailwater",
       "state": "OH",
       "category": "action",
-      "stage": 7.25,
+      "stage": 6.78,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:15:00Z"
+      "valid_time": "2026-12-18T10:15:00Z"
     },
     {
       "lid": "NWPO1",
       "name": "Tuscarawas River at New Philadelphia",
       "state": "OH",
       "category": "action",
-      "stage": 6.08,
+      "stage": 5.23,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
-    },
-    {
-      "lid": "WODR1",
-      "name": "Pawcatuck above Wood River Junction",
-      "state": "RI",
-      "category": "action",
-      "stage": 4.5,
-      "unit": "ft",
-      "valid_time": "2026-12-17T18:45:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
       "lid": "WSTR1",
       "name": "Pawcatuck at Westerly",
       "state": "RI",
       "category": "action",
-      "stage": 6.94,
+      "stage": 6.8,
       "unit": "ft",
-      "valid_time": "2026-12-17T19:00:00Z"
-    },
-    {
-      "lid": "JAMS1",
-      "name": "Santee River near Jamestown",
-      "state": "SC",
-      "category": "action",
-      "stage": 9.88,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T11:00:00Z"
     },
     {
       "lid": "CMDS1",
       "name": "Wateree River near Camden",
       "state": "SC",
       "category": "action",
-      "stage": 17.96,
+      "stage": 18.73,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:00:00Z"
+      "valid_time": "2026-12-18T10:00:00Z"
     },
     {
       "lid": "BVRT1",
       "name": "Hatchie River near Bolivar",
       "state": "TN",
       "category": "action",
-      "stage": 13.78,
+      "stage": 13.63,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     },
     {
-      "lid": "SRPW1",
-      "name": "Skokomish River near Potlatch",
+      "lid": "NSBT2",
+      "name": "Neches River at Saltwater Barrier",
+      "state": "TX",
+      "category": "action",
+      "stage": 3.42,
+      "unit": "ft",
+      "valid_time": "2026-12-18T10:15:00Z"
+    },
+    {
+      "lid": "SRCW1",
+      "name": "Skokomish River at Combined Forks Virtual Gage",
       "state": "WA",
       "category": "action",
-      "stage": 15.61,
-      "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "stage": 3.581,
+      "unit": "kcfs",
+      "valid_time": "2026-12-18T09:30:00Z"
     },
     {
       "lid": "LBCW4",
       "name": "LaBarge Creek above Viola",
       "state": "WY",
       "category": "action",
-      "stage": 3.68,
+      "stage": 3.51,
       "unit": "ft",
-      "valid_time": "2026-12-17T20:30:00Z"
+      "valid_time": "2026-12-18T10:30:00Z"
     }
   ]
 }

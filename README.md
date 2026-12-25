@@ -16,53 +16,53 @@ and redraws the dashboard below. No servers, no API keys, no cost.
 <!-- riverwatch:start -->
 ## 🌊 Live status
 
-_Last updated **Dec 24, 2026 at 22:04 UTC** · snapshot #39 · updates every 12 hours_
+_Last updated **Dec 25, 2026 at 12:25 UTC** · snapshot #40 · updates every 12 hours_
 
 ### Across the US right now
 
-**12** gauges in major flood · **16** moderate · **92** minor · **223** at action stage _(of 7,190 gauges reporting)_
+**11** gauges in major flood · **28** moderate · **98** minor · **255** at action stage _(of 7,155 gauges reporting)_
 
 <img src="charts/national_trend.svg" alt="US gauges at or above flood stage over time">
 
 | | Gauge | Level | Observed |
 |---|---|---|---|
-| 🟣 Major flood | [Conejo Creek above Highway 101](https://water.noaa.gov/gauges/CNJC1), CA | 22.59 ft | Dec 24, 19:35 UTC |
-| 🟣 Major flood | [St. Johns River above Lake Harney](https://water.noaa.gov/gauges/GENF1), FL | 11.03 ft | Dec 24, 20:30 UTC |
-| 🟣 Major flood | [St. Johns River at Astor](https://water.noaa.gov/gauges/ASTF1), FL | 4.04 ft | Dec 24, 20:30 UTC |
-| 🟣 Major flood | [St. Johns River near Deland](https://water.noaa.gov/gauges/DLAF1), FL | 5.9 ft | Dec 24, 21:30 UTC |
-| 🟣 Major flood | [St. Johns River near Sanford](https://water.noaa.gov/gauges/SNFF1), FL | 8.09 ft | Dec 24, 20:30 UTC |
-| 🟣 Major flood | [Tickfaw River at Holden](https://water.noaa.gov/gauges/HOLL1), LA | 23.18 ft | Dec 24, 20:45 UTC |
-| 🟣 Major flood | [Pamlico Sound at Stumpy Point (in MLLW)](https://water.noaa.gov/gauges/STUN7), NC | 7.79 ft | Dec 24, 21:35 UTC |
-| 🟣 Major flood | [Devils Lake near Devils Lake](https://water.noaa.gov/gauges/DCBN8), ND | 49.76 ft | Dec 24, 21:00 UTC |
-| 🟣 Major flood | [Eastern Stump Lake near Lakota](https://water.noaa.gov/gauges/ESLN8), ND | 49.75 ft | Dec 24, 21:15 UTC |
-| 🟣 Major flood | [Millstone River at Griggstown](https://water.noaa.gov/gauges/GTNN4), NJ | 16.2 ft | Dec 24, 21:30 UTC |
-| 🟣 Major flood | [North Branch Raritan River at South Branch](https://water.noaa.gov/gauges/SBRN4), NJ | 11.36 ft | Dec 24, 21:00 UTC |
-| 🟣 Major flood | [Saddle River at Lodi](https://water.noaa.gov/gauges/LODN4), NJ | 8.49 ft | Dec 24, 21:45 UTC |
-| 🔴 Moderate flood | [Styx River near Elsanor](https://water.noaa.gov/gauges/STXA1), AL | 16.03 ft | Dec 24, 21:00 UTC |
-| 🔴 Moderate flood | [Housatonic River at Stevenson](https://water.noaa.gov/gauges/STVC3), CT | 15.07 ft | Dec 24, 20:30 UTC |
-| 🔴 Moderate flood | [Still River at Brookfield](https://water.noaa.gov/gauges/BKFC3), CT | 14.23 ft | Dec 24, 20:45 UTC |
+| 🟣 Major flood | [Still River at Brookfield](https://water.noaa.gov/gauges/BKFC3), CT | 17.61 ft | Dec 25, 11:45 UTC |
+| 🟣 Major flood | [Yantic River at Yantic](https://water.noaa.gov/gauges/YTCC3), CT | 13.33 ft | Dec 25, 11:45 UTC |
+| 🟣 Major flood | [St. Johns River above Lake Harney](https://water.noaa.gov/gauges/GENF1), FL | 10.98 ft | Dec 25, 11:30 UTC |
+| 🟣 Major flood | [St. Johns River at Astor](https://water.noaa.gov/gauges/ASTF1), FL | 4.16 ft | Dec 25, 11:30 UTC |
+| 🟣 Major flood | [St. Johns River near Deland](https://water.noaa.gov/gauges/DLAF1), FL | 5.97 ft | Dec 25, 11:30 UTC |
+| 🟣 Major flood | [St. Johns River near Sanford](https://water.noaa.gov/gauges/SNFF1), FL | 8.06 ft | Dec 25, 11:30 UTC |
+| 🟣 Major flood | [Devils Lake near Devils Lake](https://water.noaa.gov/gauges/DCBN8), ND | 49.7 ft | Dec 25, 11:00 UTC |
+| 🟣 Major flood | [Eastern Stump Lake near Lakota](https://water.noaa.gov/gauges/ESLN8), ND | 49.7 ft | Dec 25, 11:15 UTC |
+| 🟣 Major flood | [Prairie Creek near Silver Creek](https://water.noaa.gov/gauges/SIVN1), NE | 16.84 ft | Dec 25, 10:45 UTC |
+| 🟣 Major flood | [Millstone River at Griggstown](https://water.noaa.gov/gauges/GTNN4), NJ | 16.6 ft | Dec 25, 11:45 UTC |
+| 🟣 Major flood | [Pompton River at Pompton Plains](https://water.noaa.gov/gauges/PPPN4), NJ | 19.01 ft | Dec 25, 11:15 UTC |
+| 🔴 Moderate flood | [Yentna River near Lake Creek](https://water.noaa.gov/gauges/YLKA2), AK | 23.47 ft | Dec 25, 09:51 UTC |
+| 🔴 Moderate flood | [Styx River near Elsanor](https://water.noaa.gov/gauges/STXA1), AL | 14.26 ft | Dec 25, 11:00 UTC |
+| 🔴 Moderate flood | [Ochlockonee River near Concord (CR 12)](https://water.noaa.gov/gauges/CONF1), FL | 38.53 ft | Dec 25, 11:45 UTC |
+| 🔴 Moderate flood | [Shoal River near Crestview](https://water.noaa.gov/gauges/CRVF1), FL | 12.89 ft | Dec 25, 11:15 UTC |
 
-_…and 328 more in [`data/flooding_now.json`](data/flooding_now.json)._
+_…and 377 more in [`data/flooding_now.json`](data/flooding_now.json)._
 
 ### Watchlist
 
 | | River gauge | Now | 24 h | Flood stage | Last 30 days | Forecast peak | What this level means |
 |---|---|---|---|---|---|---|---|
-| 🟢 | [Potomac River near Washington DC (Little Falls)](https://water.noaa.gov/gauges/BRKM2), MD<br><sub>Normal</sub> | **4.09 ft** | ↑ 0.26 ft | 10 ft (41%) | <img src="charts/BRKM2.svg" width="160" height="36" alt="30-day trend"> | 7.8 ft<br><sub>Dec 26, 18:00 UTC</sub> | **At 3.5 ft:** The river reaches caution level for boaters, as defined by the State of Maryland. Fast moving water and changing currents will be… |
-| 🟢 | [Potomac River at Point of Rocks](https://water.noaa.gov/gauges/PORM2), MD<br><sub>Normal</sub> | **3.42 ft** | ↑ 0.47 ft | 16 ft (21%) | <img src="charts/PORM2.svg" width="160" height="36" alt="30-day trend"> | 11.6 ft<br><sub>Dec 27, 00:00 UTC</sub> | **At 2 ft:** The river reaches caution level for boaters, as defined by the State of Maryland. Fast moving water and changing currents can be expected. |
-| 🟢 | [Susquehanna River at Harrisburg](https://water.noaa.gov/gauges/HARP1), PA<br><sub>Normal</sub> | **6.61 ft** | ↑ 1.7 ft | 17 ft (39%) | <img src="charts/HARP1.svg" width="160" height="36" alt="30-day trend"> | 10.9 ft<br><sub>Dec 25, 18:00 UTC</sub> | Next, at 11 ft: Recreational use of City Island begins to be curtailed. River interests are encouraged to monitor conditions. |
-| 🟢 | [Hudson River at Albany](https://water.noaa.gov/gauges/ALBN6), NY<br><sub>Normal</sub> | **7.63 ft** | ↑ 3.33 ft | 11 ft (69%) | <img src="charts/ALBN6.svg" width="160" height="36" alt="30-day trend"> | 7.7 ft<br><sub>Dec 26, 22:00 UTC</sub> | Next, at 8 ft: Water reaches the Corning Preserve. |
-| 🟢 | [Connecticut River at Hartford](https://water.noaa.gov/gauges/HFDC3), CT<br><sub>Normal</sub> | **8.25 ft** | ↑ 1.64 ft | 16 ft (52%) | <img src="charts/HFDC3.svg" width="160" height="36" alt="30-day trend"> | 23.7 ft<br><sub>Dec 27, 04:00 UTC</sub> | Next, at 14 ft: Recreational boaters may need to secure their boats as the river elevation exceeds some docks. Swift river flows will also cause… |
-| 🟢 | [Ohio River at Pittsburgh](https://water.noaa.gov/gauges/PTTP1), PA<br><sub>Normal</sub> | **16.52 ft** | ↑ 0.25 ft | 22 ft (75%) | <img src="charts/PTTP1.svg" width="160" height="36" alt="30-day trend"> | 16.6 ft<br><sub>Dec 25, 00:00 UTC</sub> | Next, at 18 ft: Water begins to flow onto the Monongahela Parking Wharf. |
-| 🟢 | [Ohio River at Cincinnati](https://water.noaa.gov/gauges/CCNO1), OH<br><sub>Normal</sub> | **29.92 ft** | ↑ 1.37 ft | 52 ft (58%) | <img src="charts/CCNO1.svg" width="160" height="36" alt="30-day trend"> | 32.1 ft<br><sub>Dec 28, 18:00 UTC</sub> | Next, at 42 ft: Flooding encroaches Riverbend Music Center. |
-| 🟢 | [Mississippi River at St. Louis](https://water.noaa.gov/gauges/EADM7), MO<br><sub>Normal</sub> | **2.84 ft** | ↑ 0.19 ft | 30 ft (9%) | <img src="charts/EADM7.svg" width="160" height="36" alt="30-day trend"> | 4.4 ft<br><sub>Dec 29, 12:00 UTC</sub> | Next, at 32 ft: Flood panels at Carr Street and Poplar Street are installed. Water will reach the base of the floodgates at Carr Street at 35 feet, and at… |
-| 🟢 | [Mississippi River at Memphis](https://water.noaa.gov/gauges/MEMT1), TN<br><sub>Normal</sub> | **10.83 ft** | ↓ 0.44 ft | 34 ft (32%) | <img src="charts/MEMT1.svg" width="160" height="36" alt="30-day trend"> | 10.7 ft<br><sub>Dec 25, 00:00 UTC</sub> | Next, at 23 ft: In Arkansas, fields begin to flood near Poker Point Landing. Hopefield Chute begins to spread over Robinson Crusoe Road. |
-| 🟢 | [Mississippi River at Vicksburg](https://water.noaa.gov/gauges/VCKM6), MS<br><sub>Normal</sub> | **23.1 ft** | ↓ 0.39 ft | 43 ft (54%) | <img src="charts/VCKM6.svg" width="160" height="36" alt="30-day trend"> | 23.1 ft<br><sub>Dec 25, 00:00 UTC</sub> | Next, at 36.5 ft: Water begins to affect the Long Lake Community. The low road to Kings Island becomes impassable. |
-| 🟢 | [Mississippi River at New Orleans](https://water.noaa.gov/gauges/NORL1), LA<br><sub>Normal</sub> | **4.16 ft** | ↓ 0.69 ft | 17 ft (24%) | <img src="charts/NORL1.svg" width="160" height="36" alt="30-day trend"> | 5.2 ft<br><sub>Dec 25, 06:00 UTC</sub> | Next, at 13 ft: Strong eddies will develop below the gage at Carrollton, with increased negative impacts on navigation. |
-| 🟢 | [Missouri River at Kansas City](https://water.noaa.gov/gauges/KCDM7), MO<br><sub>Normal</sub> | **10.44 ft** | ↑ 1.11 ft | 32 ft (33%) | <img src="charts/KCDM7.svg" width="160" height="36" alt="30-day trend"> | 10.6 ft<br><sub>Dec 25, 00:00 UTC</sub> | Next, at 32 ft: Minor flooding outside of levees occurs. |
-| 🟢 | [Red River of the North at Fargo](https://water.noaa.gov/gauges/FGON8), ND<br><sub>Normal</sub> | **14.25 ft** | ↓ 0.06 ft | 18 ft (79%) | <img src="charts/FGON8.svg" width="160" height="36" alt="30-day trend"> | — | Next, at 17 ft: ACTION STAGE/FORECAST SERVICE STAGE. Water rises to the edge of the bike path at El Zagal bowl along Elm St N between 14th and 15th Ave… |
-| 🟢 | [Columbia River at Vancouver](https://water.noaa.gov/gauges/VAPW1), WA<br><sub>Normal</sub> | **5.74 ft** | ↓ 0.35 ft | 16 ft (36%) | <img src="charts/VAPW1.svg" width="160" height="36" alt="30-day trend"> | 8.49 ft<br><sub>Dec 25, 00:00 UTC</sub> | Next, at 16 ft: expect flooding of some islands and low areas, with minor impacts for parks and trails along the river. |
-| 🟢 | [Russian River at Guerneville](https://water.noaa.gov/gauges/GUEC1), CA<br><sub>Normal</sub> | **4.63 ft** | → steady | 32 ft (14%) | <img src="charts/GUEC1.svg" width="160" height="36" alt="30-day trend"> | 14.94 ft<br><sub>Dec 27, 13:00 UTC</sub> | Next, at 29 ft: Action Stage. |
+| 🟡 | [Potomac River near Washington DC (Little Falls)](https://water.noaa.gov/gauges/BRKM2), MD<br><sub>Action stage</sub> | **5.55 ft** | ↑ 1.66 ft | 10 ft (55%) | <img src="charts/BRKM2.svg" width="160" height="36" alt="30-day trend"> | 8 ft<br><sub>Dec 26, 18:00 UTC</sub> | **At 5.5 ft:** Water reaches the top of the ferry landing for Sycamore Island. Ferry service to the island will likely be suspended. |
+| 🟢 | [Potomac River at Point of Rocks](https://water.noaa.gov/gauges/PORM2), MD<br><sub>Normal</sub> | **5.88 ft** | ↑ 3.09 ft | 16 ft (37%) | <img src="charts/PORM2.svg" width="160" height="36" alt="30-day trend"> | 12.6 ft<br><sub>Dec 26, 18:00 UTC</sub> | **At 5.5 ft:** The river reaches danger level for boaters, as defined by the State of Maryland. Conditions are extremely hazardous. |
+| 🟢 | [Susquehanna River at Harrisburg](https://water.noaa.gov/gauges/HARP1), PA<br><sub>Normal</sub> | **9.79 ft** | ↑ 4.74 ft | 17 ft (58%) | <img src="charts/HARP1.svg" width="160" height="36" alt="30-day trend"> | 12 ft<br><sub>Dec 26, 00:00 UTC</sub> | Next, at 11 ft: Recreational use of City Island begins to be curtailed. River interests are encouraged to monitor conditions. |
+| 🟢 | [Hudson River at Albany](https://water.noaa.gov/gauges/ALBN6), NY<br><sub>Normal</sub> | **5.91 ft** | ↑ 2.77 ft | 11 ft (54%) | <img src="charts/ALBN6.svg" width="160" height="36" alt="30-day trend"> | 7.6 ft<br><sub>Dec 27, 23:00 UTC</sub> | Next, at 8 ft: Water reaches the Corning Preserve. |
+| 🟢 | [Connecticut River at Hartford](https://water.noaa.gov/gauges/HFDC3), CT<br><sub>Normal</sub> | **11.39 ft** | ↑ 5.07 ft | 16 ft (71%) | <img src="charts/HFDC3.svg" width="160" height="36" alt="30-day trend"> | 21.4 ft<br><sub>Dec 27, 01:00 UTC</sub> | Next, at 14 ft: Recreational boaters may need to secure their boats as the river elevation exceeds some docks. Swift river flows will also cause… |
+| 🟢 | [Ohio River at Pittsburgh](https://water.noaa.gov/gauges/PTTP1), PA<br><sub>Normal</sub> | **16.5 ft** | ↑ 0.23 ft | 22 ft (75%) | <img src="charts/PTTP1.svg" width="160" height="36" alt="30-day trend"> | 16.6 ft<br><sub>Dec 25, 12:00 UTC</sub> | Next, at 18 ft: Water begins to flow onto the Monongahela Parking Wharf. |
+| 🟢 | [Ohio River at Cincinnati](https://water.noaa.gov/gauges/CCNO1), OH<br><sub>Normal</sub> | **29.93 ft** | ↑ 0.11 ft | 52 ft (58%) | <img src="charts/CCNO1.svg" width="160" height="36" alt="30-day trend"> | 32.1 ft<br><sub>Dec 28, 18:00 UTC</sub> | Next, at 42 ft: Flooding encroaches Riverbend Music Center. |
+| 🟢 | [Mississippi River at St. Louis](https://water.noaa.gov/gauges/EADM7), MO<br><sub>Normal</sub> | **2.37 ft** | ↓ 0.58 ft | 30 ft (8%) | <img src="charts/EADM7.svg" width="160" height="36" alt="30-day trend"> | 4.2 ft<br><sub>Dec 29, 06:00 UTC</sub> | Next, at 32 ft: Flood panels at Carr Street and Poplar Street are installed. Water will reach the base of the floodgates at Carr Street at 35 feet, and at… |
+| 🟢 | [Mississippi River at Memphis](https://water.noaa.gov/gauges/MEMT1), TN<br><sub>Normal</sub> | **10.49 ft** | ↓ 0.5 ft | 34 ft (31%) | <img src="charts/MEMT1.svg" width="160" height="36" alt="30-day trend"> | 10.5 ft<br><sub>Dec 25, 12:00 UTC</sub> | Next, at 23 ft: In Arkansas, fields begin to flood near Poker Point Landing. Hopefield Chute begins to spread over Robinson Crusoe Road. |
+| 🟢 | [Mississippi River at Vicksburg](https://water.noaa.gov/gauges/VCKM6), MS<br><sub>Normal</sub> | **22.79 ft** | ↓ 0.57 ft | 43 ft (53%) | <img src="charts/VCKM6.svg" width="160" height="36" alt="30-day trend"> | 22.9 ft<br><sub>Dec 25, 12:00 UTC</sub> | Next, at 36.5 ft: Water begins to affect the Long Lake Community. The low road to Kings Island becomes impassable. |
+| 🟢 | [Mississippi River at New Orleans](https://water.noaa.gov/gauges/NORL1), LA<br><sub>Normal</sub> | **4.89 ft** | ↓ 0.36 ft | 17 ft (29%) | <img src="charts/NORL1.svg" width="160" height="36" alt="30-day trend"> | 5.2 ft<br><sub>Dec 25, 12:00 UTC</sub> | Next, at 13 ft: Strong eddies will develop below the gage at Carrollton, with increased negative impacts on navigation. |
+| 🟢 | [Missouri River at Kansas City](https://water.noaa.gov/gauges/KCDM7), MO<br><sub>Normal</sub> | **10.29 ft** | ↑ 0.53 ft | 32 ft (32%) | <img src="charts/KCDM7.svg" width="160" height="36" alt="30-day trend"> | 10.3 ft<br><sub>Dec 25, 12:00 UTC</sub> | Next, at 32 ft: Minor flooding outside of levees occurs. |
+| 🟢 | [Red River of the North at Fargo](https://water.noaa.gov/gauges/FGON8), ND<br><sub>Normal</sub> | **14.19 ft** | ↓ 0.1 ft | 18 ft (79%) | <img src="charts/FGON8.svg" width="160" height="36" alt="30-day trend"> | — | Next, at 17 ft: ACTION STAGE/FORECAST SERVICE STAGE. Water rises to the edge of the bike path at El Zagal bowl along Elm St N between 14th and 15th Ave… |
+| 🟢 | [Columbia River at Vancouver](https://water.noaa.gov/gauges/VAPW1), WA<br><sub>Normal</sub> | **5.53 ft** | ↑ 0.24 ft | 16 ft (35%) | <img src="charts/VAPW1.svg" width="160" height="36" alt="30-day trend"> | 8.13 ft<br><sub>Dec 27, 02:00 UTC</sub> | Next, at 16 ft: expect flooding of some islands and low areas, with minor impacts for parks and trails along the river. |
+| 🟢 | [Russian River at Guerneville](https://water.noaa.gov/gauges/GUEC1), CA<br><sub>Normal</sub> | **4.69 ft** | ↑ 0.06 ft | 32 ft (15%) | <img src="charts/GUEC1.svg" width="160" height="36" alt="30-day trend"> | 14.94 ft<br><sub>Dec 27, 13:00 UTC</sub> | Next, at 29 ft: Action Stage. |
 
 🟢 normal · 🟡 action stage · 🟠 minor flood · 🔴 moderate flood · 🟣 major flood · ⚪ no current data
 <!-- riverwatch:end -->

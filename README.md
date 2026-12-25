@@ -5,6 +5,7 @@
 ![Python](https://img.shields.io/badge/python-3.11+-3776AB?logo=python&logoColor=white)
 ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 ![Data](https://img.shields.io/badge/data-NOAA%20NWPS-0b5394)
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=us-river-gauges)
 
 **A self-running data pipeline that tracks US river levels and flooding, every 12 hours.**
 

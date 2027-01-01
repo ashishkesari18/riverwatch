@@ -1328,3 +1328,5 @@ hour_utc,stage,stage_unit,flow,flow_unit
 2026-12-31T17:00Z,8.22,ft,35.4,kcfs
 2026-12-31T18:00Z,8.23,ft,35.4,kcfs
 2026-12-31T19:00Z,8.25,ft,35.5,kcfs
+2027-01-01T00:00Z,8.36,ft,36,kcfs
+2027-01-01T01:00Z,8.37,ft,36,kcfs
